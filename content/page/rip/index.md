@@ -224,6 +224,10 @@ For all other countries, [see Wikipedia's list](https://en.wikipedia.org/wiki/Li
 
 > 据悉，孙馨钰在遗言中透露，导师（[谷文萍](https://baike.baidu.com/item/%E8%B0%B7%E6%96%87%E8%90%8D/15783783)）安排的任务严重影响其规培工作，自己曾遭受导师训斥，被威胁不给毕业。因试图跳楼被送进精神病科，事后被要求签保证书，遭到反复训斥，被要求反思。[百度百科](https://baike.baidu.com/item/3%C2%B714%E9%95%BF%E6%B2%99%E7%A0%94%E7%A9%B6%E7%94%9F%E5%9D%A0%E6%B1%9F%E4%BA%8B%E4%BB%B6/67497192)
 
+## 沃伦·巴菲特
+
+> 沃伦·爱德华·巴菲特（英语：Warren Edward Buffett，/ˈbʌfɪt/ BUF-it；1930 年 8 月 30 日—2026 年 12 月 1 日）是美国投资家、企业家及慈善家，以长期价值投资与简朴生活而广为人知，有“奥马哈神谕”（The Oracle of Omaha）、“股神”之誉。巴菲特曾是综合控股企业伯克希尔·哈撒韦公司的最大股东，并于 1970 年至 2025 年间担任公司首席执行官。 [维基百科](https://zh.wikipedia.org/wiki/%E6%B2%83%E4%BC%A6%C2%B7%E5%B7%B4%E8%8F%B2%E7%89%B9)
+
 ## 致谢
 
 - 也请参考[那些秋叶 - One Among Us](https://one-among.us/)，这里的一些图片引用自此。
