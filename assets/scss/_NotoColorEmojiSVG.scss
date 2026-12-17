@@ -1,5 +1,9 @@
 /* https://unpkg.com/@fontsource/noto-color-emoji@5.2.10/index.css */
 /* color-SVG colored fonts are not supported by Chromium. */
+/* Apple's lack of COLRv1 support forces Safari to use this color-SVG variant; ironically,
+   WebKit reports SVG emoji disappearing and rendering slowly:
+   https://bugs.webkit.org/show_bug.cgi?id=280102
+   https://bugs.webkit.org/show_bug.cgi?id=305636 */
 /* noto-color-emoji-[0]-400-normal */
 @font-face {
     font-family: "Noto Color Emoji";
